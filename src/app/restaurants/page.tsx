@@ -5,11 +5,7 @@ export const metadata = {
   title: "المطاعم | مونجي ديزاد",
 };
 
-export default function RestaurantsPage({
-  searchParams,
-}: {
-  searchParams: Promise<{ category?: string; q?: string }>;
-}) {
+export default function RestaurantsPage() {
   return (
     <Suspense
       fallback={
@@ -18,7 +14,7 @@ export default function RestaurantsPage({
         </div>
       }
     >
-      <RestaurantsBrowser searchParams={searchParams} />
+      <RestaurantsBrowser />
     </Suspense>
   );
 }
