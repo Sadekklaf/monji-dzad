@@ -1,18 +1,20 @@
+"use client";
+
 import Link from "next/link";
+import { useSearchParams } from "next/navigation";
 import { CATEGORIES, RESTAURANTS } from "@/lib/data";
 import { RestaurantCard } from "@/components/RestaurantCard";
 import { filterRestaurants } from "@/lib/pricing";
 import type { CategoryId } from "@/lib/types";
 
-export async function RestaurantsBrowser({
-  searchParams,
-}: {
-  searchParams: Promise<{ category?: string; q?: string }>;
-}) {
-  const { category, q } = await searchParams;
+export function RestaurantsBrowser() {
+  const searchParams = useSearchParams();
+  const category = searchParams.get("category");
+  const q = searchParams.get("q") ?? "";
+
   const activeCategory = (CATEGORIES.find((c) => c.id === category)?.id ??
     "all") as CategoryId;
-  const query = (q ?? "").trim();
+  const query = q.trim();
 
   const filtered = filterRestaurants(RESTAURANTS, {
     category: activeCategory,
@@ -53,8 +55,8 @@ export async function RestaurantsBrowser({
           if (cat.id !== "all") params.set("category", cat.id);
           if (query) params.set("q", query);
           const href = params.toString()
-            ? `/restaurants?${params.toString()}`
-            : "/restaurants";
+            ? `/restaurants/?${params.toString()}`
+            : "/restaurants/";
           return (
             <Link
               key={cat.id}
@@ -80,7 +82,7 @@ export async function RestaurantsBrowser({
             جرب كلمة أخرى ولا شوف كل المطاعم.
           </p>
           <Link
-            href="/restaurants"
+            href="/restaurants/"
             className="mt-4 inline-block rounded-full bg-brand px-5 py-2 text-sm font-bold text-white"
           >
             شوف الكل
