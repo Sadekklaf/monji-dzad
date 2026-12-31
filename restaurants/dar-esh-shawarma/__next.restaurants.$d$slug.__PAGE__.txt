@@ -1,0 +1,41 @@
+1:"$Sreact.fragment"
+2:"/monji-dzad/_next/static/chunks/2ik_ti3jd0bla.js"
+3:I[2971,["$2"],"Header"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:"/monji-dzad/_next/static/chunks/2c4qb_d8k4zqu.js"
+7:I[22016,["$2","$6"],""]
+1b:"ViewportBoundary"
+1c:I[97367,["$2"],"$1b"]
+1d:"MetadataBoundary"
+1e:I[97367,["$2"],"$1d"]
+1f:"$Sreact.suspense"
+:HL["/monji-dzad/_next/static/chunks/2rzhz9edx3m60.css","style"]
+9:X
+c:X
+c:C
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"mx-auto max-w-6xl px-4 py-6","children":[["$","$L7",null,{"href":"/restaurants","className":"text-sm font-bold text-brand hover:underline","children":"→ رجوع للمطاعم"}],["$","section",null,{"className":"mt-4 overflow-hidden rounded-3xl border border-orange-100 bg-white shadow-sm","children":[["$","div",null,{"className":"grid h-40 place-items-center text-7xl sm:h-52 sm:text-8xl","style":{"background":"linear-gradient(135deg, #b4530922, #b4530955)"},"children":"🥙"}],["$","div",null,{"className":"p-5 sm:p-6","children":[["$","div",null,{"className":"flex flex-wrap items-start justify-between gap-3","children":[["$","div",null,{"children":[["$","h1",null,{"className":"text-2xl font-black text-stone-900","children":"دار الشاورما"}],["$","p",null,{"className":"mt-1 text-sm text-stone-500","children":"شاورما على الفحم و صوص الثوم الأصيل"}]]}],["$","span",null,{"className":"rounded-full bg-emerald-50 px-3 py-1 text-sm font-bold text-emerald-700","children":["★ ",4.7," ",["$","span",null,{"className":"font-normal text-emerald-600","children":["(",1284," تقييم)"]}]]}]]}],["$","div",null,{"className":"mt-4 flex flex-wrap gap-2 text-xs font-bold text-stone-600","children":["$L10","$L11","$L12","$L13",["$L14","$L15","$L16"]]}]]}]]}],"$L17"]}],["$L18"],"$L19"]}],"p":"$@1a","v":null,"s":"$9"}}]]
+d:[["children",{"s":{"n":"slug","t":"d","k":"dar-esh-shawarma","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@e","v":"$c","s":"$9"},"c":"$Qf"}]]
+a:[["children",{"s":"restaurants","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/monji-dzad/_next/static/chunks/2rzhz9edx3m60.css","precedence":"next"}],["$","script","script-0",{"src":"/monji-dzad/_next/static/chunks/2ik_ti3jd0bla.js","async":true}]],["$","html",null,{"lang":"ar","dir":"rtl","className":"h-full antialiased","children":["$","body",null,{"className":"min-h-full flex flex-col bg-background text-foreground","children":[["$","$L3",null,{}],["$","main",null,{"className":"flex-1 w-full","children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","div",null,{"className":"mx-auto grid min-h-[50vh] max-w-md place-items-center px-4 text-center","children":["$","div",null,{"children":[["$","div",null,{"className":"text-6xl","children":"🍽️"}],["$","h1",null,{"className":"mt-4 text-2xl font-black text-stone-900","children":"الصفحة ما لقيناهاش"}],["$","p",null,{"className":"mt-2 text-sm text-stone-500","children":"يمكن المطعم تبدّل ولا الرابط غلط."}],["$","$L7",null,{"href":"/","className":"mt-5 inline-block rounded-full bg-brand px-6 py-2.5 text-sm font-bold text-white hover:bg-brand-dark","children":"رجع للرئيسية"}]]}]}],[]]}]}],["$","footer",null,{"className":"mt-16 border-t border-orange-100 bg-white","children":[["$","div",null,{"className":"mx-auto grid max-w-6xl gap-8 px-4 py-10 sm:grid-cols-3","children":[["$","div",null,{"children":[["$","div",null,{"className":"flex items-center gap-2","children":[["$","span",null,{"className":"grid h-9 w-9 place-items-center rounded-2xl bg-brand text-lg","children":"🛵"}],["$","span",null,{"className":"text-base font-extrabold text-brand-dark","children":["مونجي ",["$","span",null,{"className":"text-brand","children":"ديزاد"}]]}]]}],["$","p",null,{"className":"mt-3 text-sm leading-7 text-stone-500","children":"ماكلة الدار، تجيلك حتى باب الدار"}]]}],["$","div",null,{"children":[["$","h4",null,{"className":"text-sm font-bold text-stone-800","children":"روابط سريعة"}],["$","ul",null,{"className":"mt-3 space-y-2 text-sm text-stone-500","children":[["$","li",null,{"children":["$","$L7",null,{"href":"/restaurants","className":"hover:text-brand","children":"كل المطاعم"}]}],["$","li",null,{"children":["$","$L7",null,{"href":"/orders","className":"hover:text-brand","children":"تتبع طلباتي"}]}],["$","li",null,{"children":["$","$L7",null,{"href":"/cart","className":"hover:text-brand","children":"سلّة الطلبات"}]}]]}]]}],["$","div",null,{"children":[["$","h4",null,{"className":"text-sm font-bold text-stone-800","children":"خدماتنا"}],["$","ul",null,{"className":"mt-3 space-y-2 text-sm text-stone-500","children":[["$","li",null,{"children":"توصيل سريع داخل المدينة"}],["$","li",null,{"children":"الدفع نقدًا عند الاستلام"}],["$","li",null,{"children":"متابعة الطلب حتى باب الدار"}]]}]]}]]}],["$","div",null,{"className":"border-t border-orange-50 py-4 text-center text-xs text-stone-400","children":["© ","مونجي ديزاد"," — كل الحقوق محفوظة"]}]]}]]}]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"مونجي ديزاد | طلب ماكلة أونلاين"}],["$","meta","1",{"name":"description","content":"مونجي ديزاد — اطلب من مطاعمك المفضلة في الجزائر و توصلك حتى باب الدار."}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$9"}},"u":"$@21","b":"7H8OXFpZinm52loIjrPbY"}
+22:I[10659,["$2","$6"],"MenuBrowser"]
+23:I[97367,["$2"],"OutletBoundary"]
+10:["$","span",null,{"className":"rounded-full bg-stone-100 px-3 py-1.5","children":["📍 ","حسين داي","، ","الجزائر العاصمة"]}]
+11:["$","span",null,{"className":"rounded-full bg-stone-100 px-3 py-1.5","children":["🛵 ",20,"–",35," ","دقيقة"]}]
+12:["$","span",null,{"className":"rounded-full bg-stone-100 px-3 py-1.5","children":["🚚 التوصيل ","200 دج"]}]
+13:["$","span",null,{"className":"rounded-full bg-stone-100 px-3 py-1.5","children":["🧾 الحد الأدنى ","600 دج"]}]
+14:["$","span","ساندويتش",{"className":"rounded-full bg-orange-50 px-3 py-1.5 text-brand-dark","children":"ساندويتش"}]
+15:["$","span","برغر",{"className":"rounded-full bg-orange-50 px-3 py-1.5 text-brand-dark","children":"برغر"}]
+16:["$","span","مشروبات",{"className":"rounded-full bg-orange-50 px-3 py-1.5 text-brand-dark","children":"مشروبات"}]
+17:["$","section",null,{"className":"mt-6","children":[["$","h2",null,{"className":"text-lg font-extrabold text-stone-900","children":"القائمة"}],["$","div",null,{"className":"mt-3","children":["$","$L22",null,{"dishes":[{"id":"chaw-1","name":"شاورما دجاج كبيرة","description":"خبز طازج، دجاج مشوي، صوص ثوم و مخلل","price":650,"category":"sandwich","emoji":"🌯","popular":true},{"id":"chaw-2","name":"شاورما لحم صغيرة","description":"لحم غنم مفروم، طماطم و بصل","price":520,"category":"sandwich","emoji":"🥙"},{"id":"chaw-3","name":"برغر دجاج كرسبي","description":"صدر دجاج مقرمش، جبن شيدر و مايونيز","price":700,"category":"burger","emoji":"🍔","popular":true},{"id":"chaw-4","name":"بطاطا مقلية كبيرة","description":"بطاطا طازجة مع بهارات الدار","price":250,"category":"burger","emoji":"🍟"},{"id":"chaw-5","name":"عصير ليمون بالنعناع","description":"ليمون طازج و نعناع بارد","price":300,"category":"drink","emoji":"🍹"}]}]}]]}]
+18:["$","script","script-0",{"src":"/monji-dzad/_next/static/chunks/2c4qb_d8k4zqu.js","async":true}]
+19:["$","$L23",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@24"}]}]
+9:300
+24:null
+21:true
+9:C
+e:"$undefined"
+b:"$undefined"
+8:"$undefined"
+20:"$undefined"
+1a:"$undefined"
