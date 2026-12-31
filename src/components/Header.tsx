@@ -4,10 +4,12 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { BRAND } from "@/lib/data";
 import { useCart } from "@/lib/store";
+import { usePwa } from "@/components/PwaProvider";
 
 export function Header() {
   const pathname = usePathname();
   const { itemCount } = useCart();
+  const { canInstall, installed, install } = usePwa();
 
   const links = [
     { href: "/", label: "الرئيسية" },
@@ -53,6 +55,23 @@ export function Header() {
         </nav>
 
         <div className="flex-1" />
+
+        {canInstall && (
+          <button
+            type="button"
+            onClick={install}
+            className="inline-flex items-center gap-1.5 rounded-full border border-brand/30 bg-orange-50 px-3 py-2 text-xs font-bold text-brand-dark transition hover:bg-orange-100"
+            title="ثبّت التطبيق على جهازك"
+          >
+            <span>⬇️</span>
+            <span className="hidden md:inline">ثبّت التطبيق</span>
+          </button>
+        )}
+        {installed && (
+          <span className="hidden items-center gap-1 rounded-full bg-emerald-50 px-3 py-1.5 text-[11px] font-bold text-emerald-700 sm:inline-flex">
+            ✓ التطبيق مثبّت
+          </span>
+        )}
 
         <Link
           href="/cart"
